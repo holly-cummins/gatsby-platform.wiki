@@ -4,4 +4,3 @@
 --- 
 ////
 Welcome to the gatsby-platform wiki!
-<!-- this is a comment -->
