@@ -4,3 +4,8 @@
 --- 
 ////
 Welcome to the gatsby-platform wiki!
+
+= heading 
+
+== other heading 
+
