@@ -1,8 +1,10 @@
 //// 
 --- 
-:date: Some date
+date: Some date
 --- 
 ////
+:toc:
+
 Welcome to the gatsby-platform wiki!
 
 = heading 
