@@ -1,5 +1,2 @@
----
-key: value
-display_metadata: false
----
+<!-- --- title: New Title -->
 Welcome to the gatsby-platform wiki!
